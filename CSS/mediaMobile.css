@@ -1,0 +1,46 @@
+@media all and (max-width: 480px) {
+    #TimeTrackingDashboard {
+        height: 100%;
+    }
+    #TimeTrackingDashboard,
+    #TimeTrackingDashboard .container {
+        display: block;
+    }
+    #TimeTrackingDashboard .container {
+        width: 100%;
+        padding: 1rem;
+    }
+    #TimeTrackingDashboard .container .dashboard {
+        width: 100%;
+        margin-bottom: 1.5rem;
+    }
+    #TimeTrackingDashboard .container .dashboard .top {
+        display: flex;
+    }
+    #TimeTrackingDashboard .container .dashboard .top img {
+        margin: 0 1.5rem 0 0;
+    }
+    #TimeTrackingDashboard .container .dashboard .top > div h1 {
+        font-size: 1.5em;
+    }
+    #TimeTrackingDashboard .container .dashboard .bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1.5rem;
+    }
+    #TimeTrackingDashboard .container .dashboard .bottom > button {
+        margin-bottom: 0;
+    }
+    #TimeTrackingDashboard .container .box-cards {
+        grid-template-columns: auto;
+        margin-left: 0;
+    }
+    #TimeTrackingDashboard .container .box-cards .card {
+        width: 100%;
+    }
+    #TimeTrackingDashboard .container .box-cards .card .data .number-of-hours {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+}

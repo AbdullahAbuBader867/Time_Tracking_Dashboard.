@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Time tracking dashboard</title>
+        <!-- Add Icon Website -->
+        <link rel="icon" href="Images/favicon-32x32.png">
+        <!-- Add Style CSS -->
+        <link rel="stylesheet" href="CSS/style.css">
+        <link rel="stylesheet" href="CSS/mediaMobile.css">
+        <!-- Add Link Icons font awesome-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- Add Links Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="TimeTrackingDashboard" class="flexJCceAIce">
+            <div class="container flex">
+                <div class="dashboard">
+                    <div class="top">
+                        <div>
+                            <img src="Images/image-jeremy.png" alt="image-jeremy.png">
+                        </div>
+                        <div>
+                            <span>Report for</span>
+                            <h1>Jeremy Robson</h1>
+                        </div>
+                    </div>
+                    <div class="bottom flexAIstFDco">
+                        <button type="button" id="daily">Daily</button>
+                        <button type="button" class="active-button" id="weekly">Weekly</button>
+                        <button type="button" id="monthly">Monthly</button>
+                    </div>
+                </div>
+                <div class="box-cards grid3col">
+                    <div class="card work">
+                        <div class="data">
+                            <div class="flexJCsb">
+                                <h4>Work</h4>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="number-of-hours">
+                                <div>
+                                    <span id="currentHoursOfWork">32</span>hrs
+                                </div>
+                                <div>
+                                    Last Week - <span id="previoustHoursOfWork">32</span>hrs
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card play">
+                        <div class="data">
+                            <div class="flexJCsb">
+                                <h4>Play</h4>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="number-of-hours">
+                                <div>
+                                    <span id="currentHoursOfPlay">10</span>hrs
+                                </div>
+                                <div>
+                                    Last Week - <span id="previoustHoursOfPlay">8</span>hrs
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card study">
+                        <div class="data">
+                            <div class="flexJCsb">
+                                <h4>Study</h4>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="number-of-hours">
+                                <div>
+                                    <span id="currentHoursOfStudy">4</span>hrs
+                                </div>
+                                <div>
+                                    Last Week - <span id="previoustHoursOfStudy">7</span>hrs
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card exercise">
+                        <div class="data">
+                            <div class="flexJCsb">
+                                <h4>Exercise</h4>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="number-of-hours">
+                                <div>
+                                    <span id="currentHoursOfExercise">4</span>hrs
+                                </div>
+                                <div>
+                                    Last Week - <span id="previoustHoursOfExercise">5</span>hrs
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card social">
+                        <div class="data">
+                            <div class="flexJCsb">
+                                <h4>Social</h4>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="number-of-hours">
+                                <div>
+                                    <span id="currentHoursOfSocial">5</span>hrs
+                                </div>
+                                <div>
+                                    Last Week - <span id="previoustHoursOfSocial">10</span>hrs
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card self-care">
+                        <div class="data">
+                            <div class="flexJCsb">
+                                <h4>Self Care</h4>
+                                <div>
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </div>
+                            </div>
+                            <div class="number-of-hours">
+                                <div>
+                                    <span id="currentHoursOfSelfCare">2</span>hrs
+                                </div>
+                                <div>
+                                    Last Week - <span id="previoustHoursOfSelfCare">2</span>hrs
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <script src="JS/main.js"></script>
+    </body>
+</html>
